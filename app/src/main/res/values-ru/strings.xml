@@ -23,7 +23,7 @@
 
     <string name="widget_unread_label">Счётчик непрочитанного</string>
     <string name="widget_unread_description">Количество непрочитанных сообщений и упоминаний</string>
-    <string name="widget_unread_unread">непрочитано</string>
+    <string name="widget_unread_unread">Непрочитано</string>
     <plurals name="widget_unread_mentions">
         <item quantity="one">%d упоминание</item>
         <item quantity="few">%d упоминания</item>

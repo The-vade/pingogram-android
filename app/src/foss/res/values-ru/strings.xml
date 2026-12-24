@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="keep_connected_channel">Подключение</string>
-    <string name="keep_connected_channel_description">Отображается, пока Pingogram остается подключенным в фоновом режиме</string>
-    <string name="keep_connected_notification_title">Подключен для получения новых сообщений</string>
-    <string name="keep_connected_notification_text">Pingogram работает в фоновом режиме, поэтому сообщения приходят мгновенно</string>
-    <string name="keep_connected_turn_off">Выключить</string>
+    <string name="keep_connected_channel">Поддерживать подключение</string>
+    <string name="keep_connected_channel_description">Показывается, пока Pingogram поддерживает соединение в фоновом режиме</string>
+    <string name="keep_connected_notification_title">Подключение для получения новых сообщений</string>
+    <string name="keep_connected_notification_text">Pingogram остаётся подключённым в фоновом режиме, поэтому сообщения приходят сразу</string>
+    <string name="keep_connected_turn_off">Отключить</string>
+    <string name="unified_push_lost_title">Push-уведомления отключены</string>
+    <string name="unified_push_lost_text">Приложение для push-уведомлений отменило регистрацию Pingogram. Снова включите push-уведомления в разделе «Настройки → Уведомления» или воспользуйтесь функцией «Поддерживать подключение».</string>
+    <string name="unified_push_checking">Проверка новых сообщений</string>
 </resources>

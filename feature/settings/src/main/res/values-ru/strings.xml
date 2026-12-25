@@ -1698,4 +1698,131 @@
     <string name="settings_cleanup_mute">Замьютить</string>
     <string name="settings_cleanup_archive">Заархивировать</string>
     <string name="settings_cleanup_leave">Выйти</string>
+    <string name="settings_chat_wallpaper_row">Обои чата</string>
+    <string name="settings_shouts">Громкие сообщения</string>
+    <string name="settings_shouts_summary">Короткое слово ЗАГЛАВНЫМИ БУКВАМИ отображается в группе крупно, без облачка</string>
+    <string name="settings_shouts_sample">ДА!</string>
+    <string name="settings_color_theme_status"> · %1$s</string>
+    <string name="settings_group_bubbles_default">По умолчанию</string>
+    <string name="settings_group_bubbles_default_summary">Такие же облачка, как в личных чатах, имена выделены цветом</string>
+    <string name="settings_chat_header_compact_summary">Название чата сверху, действия — в меню «Ещё»</string>
+    <string name="settings_chat_header_detailed_summary">Увеличенная шапка с участниками группы и кнопками чата</string>
+    <string name="settings_color_theme_chat_wallpaper_none">В обоях чата пока нет цветов для выбора, поэтому используется последний основной цвет.</string>
+    <string name="settings_color_theme_pingogram">Pingogram</string>
+    <string name="settings_section_downloads">Загрузки</string>
+    <string name="settings_downloads_page">Загрузки</string>
+    <string name="settings_downloads_counts">%1$s · %2$s</string>
+    <plurals name="settings_downloads_downloading">
+        <item quantity="one">%d загружается</item><item quantity="few">%d загружаются</item><item quantity="many">%d загружаются</item><item quantity="other">%d загружается</item>
+    </plurals>
+    <plurals name="settings_downloads_downloaded">
+        <item quantity="one">%d загружен</item><item quantity="few">%d загружены</item><item quantity="many">%d загружено</item><item quantity="other">%d загружено</item>
+    </plurals>
+    <string name="settings_downloads_none">Загрузок пока нет</string>
+    <string name="settings_downloads_folder">Сохранять в папку «Загрузки»</string>
+    <string name="settings_downloads_default_folder">Download/Pingogram</string>
+    <string name="settings_downloads_folder_unreachable">Не удаётся открыть эту папку</string>
+    <string name="settings_downloads_use_default">Использовать Download/Pingogram</string>
+    <string name="settings_downloads_keep_out_of_gallery">Не показывать в галерее</string>
+    <string name="settings_downloads_keep_out_of_gallery_summary">Изображения и видео, сохранённые в эту папку, не будут отображаться в приложениях-галереях</string>
+    <string name="settings_downloads_choose_folder_first">Сначала выберите папку</string>
+    <string name="settings_about_app_name">Pingogram</string>
+    <string name="settings_unified_push_summary">Push-приложение пробуждает Pingogram при новых сообщениях — без Google и с небольшим расходом батареи</string>
+    <string name="settings_unified_push_needs_distributor">Требуется приложение-дистрибьютор UnifiedPush, например ntfy</string>
+    <string name="settings_unified_push_get_ntfy">Установить ntfy из F-Droid</string>
+    <string name="settings_unified_push_daily_limit_title">Около 250 уведомлений в день на ntfy.sh</string>
+    <string name="settings_unified_push_daily_limit">Сервер ntfy.sh, который использует ваше push-приложение, бесплатно передаёт около 250 уведомлений в день; уведомления из отключённых чатов не учитываются. Собственный сервер ntfy, платный тариф ntfy.sh или режим «Поддерживать соединение» снимают это ограничение.</string>
+    <string name="settings_unified_push_footer">Без сервисов Google Pingogram нужно push-приложение, например ntfy, которое будет поддерживать соединение и пробуждать его при новых сообщениях. Установите приложение и оставьте сервер по умолчанию — больше ничего настраивать не нужно. Если не хотите его использовать, включите режим «Поддерживать соединение». Сервер ntfy.sh по умолчанию бесплатно передаёт около 250 уведомлений в день.</string>
+    <string name="settings_unified_push_test_summary">Отправляет одно тестовое push-уведомление на ваш сервер и проверяет, вернулось ли оно. Для этого Pingogram сам связывается с сервером.</string>
+    <string name="settings_unified_push_test_sending">Отправляем тестовое уведомление…</string>
+    <string name="settings_unified_push_test_works_title">Уведомления работают</string>
+    <string name="settings_unified_push_test_works_text">Тестовое уведомление вернулось через push-приложение менее чем за 10 секунд.</string>
+    <string name="settings_unified_push_test_limit_title">Достигнут дневной лимит</string>
+    <string name="settings_unified_push_test_limit_text">Дневной лимит вашего push-сервера исчерпан: новые сообщения не будут пробуждать Pingogram до сброса лимита в %1$s. Собственный сервер ntfy, платный тариф ntfy.sh или режим «Поддерживать соединение» снимают это ограничение.</string>
+    <string name="settings_unified_push_test_limit_text_unknown">Дневной лимит вашего push-сервера исчерпан: новые сообщения не будут пробуждать Pingogram до его сброса. Собственный сервер ntfy, платный тариф ntfy.sh или режим «Поддерживать соединение» снимают это ограничение.</string>
+    <string name="settings_unified_push_test_gone_title">Нужно заново настроить push-уведомления</string>
+    <string name="settings_unified_push_test_gone_text">Ваш push-сервер больше не знает адрес Pingogram. Настройте push заново, чтобы получить новый адрес.</string>
+    <string name="settings_unified_push_test_failed_title">Push-приложение не доставляет уведомления</string>
+    <string name="settings_unified_push_test_failed_text">Тестовое уведомление не вернулось за 10 секунд. Проверьте, что push-приложение запущено и подключено, или используйте режим «Поддерживать соединение».</string>
+    <string name="settings_unified_push_test_network">Результат относится к текущей сети телефона. В другой сети он может отличаться.</string>
+    <string name="settings_unified_push_test_set_up_again">Настроить заново</string>
+    <string name="settings_unified_push_test_done">ОК</string>
+    <string name="settings_unified_push_choose">Выбрать push-приложение</string>
+    <string name="settings_chat_folder_picker_loading">Загрузка чатов</string>
+    <string name="sticker_set_copy_link">Копировать ссылку</string>
+    <string name="sticker_set_link_copied">Ссылка скопирована</string>
+    <string name="sticker_set_link_label">Ссылка на набор стикеров</string>
+    <string name="settings_send_silently_summary">Сообщения отправляются без звука. Чтобы отправить со звуком, нажмите и удерживайте кнопку отправки.</string>
+    <string name="settings_confirm_bot_commands_summary">Спрашивать подтверждение перед отправкой команды из меню бота</string>
+    <string name="settings_mini_apps_summary">Сайты ботов открываются по их кнопкам и ссылкам; при первом открытии каждого бота потребуется подтверждение</string>
+    <string name="settings_undo_redo">Отменить и повторить</string>
+    <string name="settings_undo_redo_summary">В меню поля ввода сообщения, если есть действия, которые можно отменить или повторить</string>
+    <string name="settings_listen">Прослушивать сообщения</string>
+    <string name="settings_listen_summary">Зачитывать вслух сообщение или непрочитанные публикации канала голосом этого телефона</string>
+    <string name="settings_proxy_paste">Вставить прокси</string>
+    <string name="settings_proxy_paste_summary">Добавить все скопированные ссылки на прокси</string>
+    <string name="settings_proxy_paste_none">В буфере обмена нет ссылок на прокси</string>
+    <plurals name="settings_proxy_pasted">
+        <item quantity="one">Добавлен %1$d прокси</item><item quantity="few">Добавлено %1$d прокси</item><item quantity="many">Добавлено %1$d прокси</item><item quantity="other">Добавлено %1$d прокси</item>
+    </plurals>
+    <plurals name="settings_proxy_pasted_known">
+        <item quantity="one">%1$d уже есть в вашем списке</item><item quantity="few">%1$d уже есть в вашем списке</item><item quantity="many">%1$d уже есть в вашем списке</item><item quantity="other">%1$d уже есть в вашем списке</item>
+    </plurals>
+    <string name="settings_proxy_pasted_both">%1$s · %2$s</string>
+    <string name="settings_proxy_address">%1$s:%2$s</string>
+    <string name="settings_proxy_auto_switch_summary">Если текущий прокси перестанет подключаться, автоматически переключаться на самый быстрый из остальных прокси на всех аккаунтах</string>
+    <string name="settings_privacy_screen_summary">Размывать текст сообщений и фотографии в чатах, пока вы не нажмёте на них. Удобно читать переписку в общественных местах.</string>
+    <string name="settings_share_phone_number">Показывать мой номер телефона новым контактам</string>
+    <string name="settings_share_phone_number_summary">Когда вы добавляете человека, он видит ваш номер. Для каждого контакта это можно изменить отдельно.</string>
+    <string name="settings_birthdays_row_summary">Показывать дни рождения контактов вверху списка контактов в соответствующие даты. Установленные напоминания всё равно сработают.</string>
+    <string name="settings_clean_links_summary">Удалять из отправляемых и открываемых ссылок параметры, которые сообщают сайтам, откуда вы пришли, например utm_source</string>
+    <string name="settings_send_typing_status_summary">Другие участники чата видят, когда вы печатаете, записываете голосовое или видеосообщение, отправляете фото или файл</string>
+    <string name="settings_incognito_keyboard_summary">Просить клавиатуру не запоминать то, что вы вводите в Pingogram. В секретных чатах это включено всегда.</string>
+    <string name="settings_drafts_button_summary">Показывать вверху списка чатов кнопку с вашими неотправленными сообщениями</string>
+    <string name="settings_catch_up_summary">Предлагать разбирать непрочитанные чаты по одному в верхней части списка чатов</string>
+    <string name="settings_unanswered_button">Ожидают ответа</string>
+    <string name="settings_cleanup_summary">Чаты, которые вы давно не открывали, — по одному</string>
+    <string name="settings_cleanup_switch_summary">Чаты, которые вы давно не открывали на этом телефоне: их можно отключить, архивировать или покинуть. Ничего не произойдёт без вашего выбора.</string>
+    <string name="settings_cleanup_months">Не открывались</string>
+    <plurals name="settings_cleanup_months_choice">
+        <item quantity="one">%d месяц</item><item quantity="few">%d месяца</item><item quantity="many">%d месяцев</item><item quantity="other">%d месяца</item>
+    </plurals>
+    <plurals name="settings_cleanup_remaining">
+        <item quantity="one">После этого останется ещё %d</item><item quantity="few">После этого останется ещё %d</item><item quantity="many">После этого останется ещё %d</item><item quantity="other">После этого останется ещё %d</item>
+    </plurals>
+    <string name="settings_cleanup_not_now">Не сейчас</string>
+    <string name="settings_cleanup_leave_title">Покинуть «%1$s»?</string>
+    <string name="settings_cleanup_leave_group">Вы покинете группу, и она исчезнет из списка чатов.</string>
+    <string name="settings_cleanup_leave_channel">Вы покинете канал, и он исчезнет из списка чатов.</string>
+    <string name="settings_cleanup_muted">Без уведомлений</string>
+    <string name="settings_cleanup_archived">В архиве</string>
+    <string name="settings_cleanup_left">Покинуты</string>
+    <string name="settings_cleanup_none">Нечего очищать</string>
+    <string name="settings_cleanup_none_body">Здесь появятся чаты, которые вы не открывали на этом телефоне в течение выбранного срока.</string>
+    <string name="settings_daily_digest">Ежедневная сводка</string>
+    <string name="settings_daily_digest_summary">Одно тихое уведомление каждое утро: непрочитанные чаты, упоминания и напоминания на сегодня</string>
+    <string name="settings_daily_digest_time">Время</string>
+    <string name="settings_unanswered_button_summary">Показывать вверху списка чатов кнопку с людьми, которые всё ещё ждут вашего ответа</string>
+    <string name="settings_unanswered_after">Ожидание ответа</string>
+    <string name="settings_unanswered_after_summary">Через какое время личный чат без вашего ответа появится в этом списке</string>
+    <plurals name="settings_unanswered_days">
+        <item quantity="one">%d день</item><item quantity="few">%d дня</item><item quantity="many">%d дней</item><item quantity="other">%d дня</item>
+    </plurals>
+    <string name="settings_compact_chat_list">Компактный список чатов</string>
+    <string name="settings_compact_chat_list_summary">Меньше фотографии и ниже строки — на экране помещается больше чатов</string>
+    <string name="settings_notes_and_names">Заметки и имена на этом телефоне</string>
+    <string name="settings_notes_and_names_summary">Ваши личные имена и заметки о группах, каналах, ботах и людях не из контактов. Telegram их не видит.</string>
+    <string name="settings_muted_words">Скрываемые слова</string>
+    <string name="settings_muted_words_summary">Сворачивать сообщения в группах, содержащие выбранные вами слова</string>
+    <string name="settings_muted_words_switch">Сворачивать сообщения с выбранными словами</string>
+    <string name="settings_muted_words_switch_summary">Только в группах. Не затрагивает ваши сообщения, упоминания и ответы вам, каналы и рекламу.</string>
+    <string name="settings_muted_words_matching">Учитываются целые слова без различия регистра и диакритических знаков, а также фрагменты текста на китайском, японском, тайском и других языках, где слова пишутся без пробелов. Нажмите на свёрнутое сообщение, чтобы показать его. Эти слова хранятся только на этом телефоне и в ваших резервных копиях.</string>
+    <string name="settings_folder_tab_counters">Счётчики непрочитанного</string>
+    <string name="settings_folder_tab_counters_summary">Показывать количество непрочитанных чатов на вкладках папок</string>
+    <string name="settings_folder_tab_counters_include_muted">Учитывать чаты без уведомлений</string>
+    <string name="settings_folder_tab_counters_include_muted_summary">Включать такие чаты в счётчик непрочитанного на вкладках папок</string>
+    <string name="settings_folder_tabs_at_bottom">Показывать вкладки внизу</string>
+    <string name="settings_folder_tabs_at_bottom_summary">Размещать вкладки папок над нижней панелью навигации</string>
+    <string name="settings_holiday_decorations">Праздничное оформление</string>
+    <string name="settings_holiday_decorations_summary">Зимняя иллюстрация в разделе «Обзор» с 24 декабря по 1 января</string>
 </resources>

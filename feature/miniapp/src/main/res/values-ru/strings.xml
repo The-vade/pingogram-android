@@ -1,3 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="miniapp_close">Закрыть</string>
+    <string name="miniapp_more_options">Другие действия</string>
+    <string name="miniapp_reload">Обновить</string>
+    <string name="miniapp_settings">Настройки</string>
+    <string name="miniapp_location">Местоположение</string>
+    <string name="miniapp_failed_title">Не удалось открыть приложение</string>
+    <string name="miniapp_failed_body">Проверьте подключение к интернету и попробуйте ещё раз.</string>
+    <string name="miniapp_try_again">Повторить</string>
+    <string name="miniapp_insecure_title">Небезопасная страница</string>
+    <string name="miniapp_insecure_body">Адрес этого мини-приложения не защищён (HTTPS), поэтому Pingogram не будет его открывать.</string>
+    <string name="miniapp_popup_ok">ОК</string>
+    <string name="miniapp_popup_close">Закрыть</string>
+    <string name="miniapp_popup_cancel">Отмена</string>
+    <string name="miniapp_close_title">Закрыть «%1$s»?</string>
+    <string name="miniapp_close_body">Внесённые изменения могут не сохраниться.</string>
+    <string name="miniapp_close_confirm">Закрыть</string>
+    <string name="miniapp_close_keep">Отмена</string>
+    <string name="miniapp_write_access_title">Разрешить «%1$s» отправлять вам сообщения?</string>
+    <string name="miniapp_write_access_body">«%1$s» сможет отправлять вам сообщения в своём чате. Вы в любой момент можете заблокировать его там.</string>
+    <string name="miniapp_allow">Разрешить</string>
+    <string name="miniapp_phone_title">Поделиться номером телефона с «%1$s»?</string>
+    <string name="miniapp_phone_body">«%1$s» получит ваш номер и имя в сообщении в вашем чате с ним.</string>
+    <string name="miniapp_share_phone">Поделиться</string>
+    <string name="miniapp_cancel">Отмена</string>
+    <string name="miniapp_no_inline_mode">У этого бота нет встроенного режима, поэтому в чат ничего не добавлено.</string>
+    <string name="miniapp_prepared_message_unsupported">Pingogram пока не умеет показывать это сообщение, поэтому оно не было отправлено.</string>
+    <string name="miniapp_location_title">Сообщить «%1$s» ваше местоположение?</string>
+    <string name="miniapp_location_body">Мини-приложение «%1$s» будет получать ваше местоположение каждый раз, когда запросит его во время работы. В фоновом режиме оно его не получает.</string>
+    <string name="miniapp_dont_allow">Не разрешать</string>
+    <string name="miniapp_location_off">Геолокация на устройстве отключена, поэтому мини-приложение не получило ваше местоположение.</string>
+    <string name="miniapp_no_location_fix">Pingogram не удалось определить ваше местоположение, поэтому мини-приложение его не получило.</string>
+    <string name="miniapp_no_payments">Pingogram пока не поддерживает платежи, поэтому операция была отменена.</string>
+    <string name="miniapp_link_unavailable">Pingogram не может открыть эту ссылку.</string>
+    <string name="miniapp_no_privacy_policy">У этого бота нет политики конфиденциальности. Отправьте боту команду /privacy, чтобы узнать, как он использует ваши данные.</string>
+    <string name="miniapp_consent_title">Открыть «%1$s»?</string>
+    <string name="miniapp_consent_site">Откроется сайт %1$s — его создал разработчик бота, а не Telegram или Pingogram.</string>
+    <string name="miniapp_consent_data">Telegram передаст ему ваше имя, имя пользователя, фотографию, язык и идентификатор Telegram. Бот использует эти данные по своему усмотрению и в соответствии со своей политикой конфиденциальности.</string>
+    <string name="miniapp_consent_data_no_policy">Telegram передаст ему ваше имя, имя пользователя, фотографию, язык и идентификатор Telegram. Бот использует эти данные по своему усмотрению. Отправьте ему /privacy, чтобы узнать, как именно.</string>
+    <string name="miniapp_consent_attachment_menu">После открытия «%1$s» также появится в меню вложений вашего аккаунта Telegram в других приложениях Telegram. Продолжая, вы принимаете условия использования мини-приложений.</string>
+    <string name="miniapp_consent_policy">Политика конфиденциальности</string>
+    <string name="miniapp_consent_terms">Условия использования мини-приложений</string>
+    <string name="miniapp_consent_write_access">Разрешить «%1$s» отправлять мне сообщения</string>
+    <string name="miniapp_consent_cancel">Отмена</string>
+    <string name="miniapp_consent_open">Открыть</string>
 </resources>
